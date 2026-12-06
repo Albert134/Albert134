@@ -1,16 +1,14 @@
 ## Hi there 👋
 
-<!--
-**Albert134/Albert134** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **backend developer** based in Cuba, working **freelance**.
 
-Here are some ideas to get you started:
+### 🛠️ What I work with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **C# / .NET** — my main stack: .NET, .NET Framework and ASP.NET Core
+- **Python**
+- **SQL** — the fundamentals
+- **Rust and Go** — with AI assistance
+
+### 🤖 Developing with AI
+
+I build with **AI agents, skills and MCP** as part of my workflow. That lets me work in languages beyond my main stack, such as Rust and Go, and shorten development times.
